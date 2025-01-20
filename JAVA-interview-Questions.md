@@ -1,5 +1,19 @@
 𝗝𝗮𝘃𝗮 𝗕𝗮𝘀𝗶𝗰𝘀 𝗮𝗻𝗱 𝗖𝗼𝗿𝗲 𝗖𝗼𝗻𝗰𝗲𝗽𝘁𝘀
 * Differentiate between Volatile and Transient Variable in Java.
+> 1. The volatile keyword:
+
+
+> 1. Ensures that a variable is read directly from main memory, not from thread cache
+> 1. Guarantees visibility of changes across multiple threads
+> 1. Used for thread synchronization and preventing memory consistency errors
+
+> The transient keyword:
+
+
+> Marks fields that should not be serialized when saving an object's state
+> Used to exclude sensitive or temporary data during object serialization
+> Has no effect on normal program execution
+
 * How is Collection different from Collections in Java?
 * What is the importance of the hashCode() and equals() contract?
 * How is the classpath variable different from the path variable?
